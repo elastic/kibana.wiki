@@ -4,15 +4,9 @@ Here are some notes about the process we use to run releases. The code for build
 
 Before running the release you need to have credentials for s3 that will allow you to upload the builds for the download.elastic.co bucket.
 
-## getting your credential
+## setup credentials
 
- 1. file a ticket with infra requesting aws credentials
- 1. login to aws and create an IAM access token for this purpose
-   1. visit "Identity & Access Management"
-   1. Select “Users”
-   1. click your user account
-   1. Create an access key under "Security Credentials > Access Keys"
- 1. copy the keys to a `.aws-config.json` file at the root of the kibana repo. Use the following format:
+ 1. get the keys from another contributor and place in a `.aws-config.json` file at the root of the kibana repo. Use the following format:
     
    ```json
    {
