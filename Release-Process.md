@@ -8,10 +8,10 @@ Before running the release you need to have credentials for s3 that will allow y
 
  1. file a ticket with infra requesting aws credentials
  1. login to aws and create an IAM access token for this purpose
-   1. visit “Identity & Access Management”
+   1. visit "Identity & Access Management"
    1. Select “Users”
    1. click your user account
-   1. Create an access key under "Security Credentials > Access Keys”
+   1. Create an access key under "Security Credentials > Access Keys"
  1. copy the keys to a `.aws-config.json` file at the root of the kibana repo. Use the following format:
     
    ```json
@@ -35,13 +35,13 @@ Before running the release you need to have credentials for s3 that will allow y
  1. commit those changes
 
    ```sh
-   git commit -a -m “version <version>”
+   git commit -a -m "version <version>"
    ```
 
  1. tag that commit
 
    ```sh
-   git tag “v<version>"
+   git tag "v<version>"
    ```
 
  1. clean out all changes (including .DS_Stores files and other hidden files)
