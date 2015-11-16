@@ -42,6 +42,8 @@ Before running the release you need to have credentials for s3 that will allow y
 
    ```sh
    git clean -fdxn -e ".aws-config.json" -e "config/kibana.dev.yml"
+   ## check files that would be removed
+   git clean -fdx -e ".aws-config.json" -e "config/kibana.dev.yml"
    ```
 
  1. install node modules
