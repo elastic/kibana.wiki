@@ -65,3 +65,6 @@ Before running the release you need to have credentials for s3 that will allow y
    git push upstream <branch>
    git push upstream v<version>
    ```
+ 1. Make sure we update this page https://www.elastic.co/downloads/kibana with the link to the new README.md like
+* https://github.com/elastic/kibana/blob/v4.3.0/README.md<br> or 
+* https://github.com/elastic/kibana/blob/4.3.1/README.md<br> (may or may not have the "v" in it depending on branch or label)
