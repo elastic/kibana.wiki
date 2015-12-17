@@ -14,7 +14,7 @@ Along with the change came some new semantics around how require statements reso
     1. proceed to *2*
 
   1. search for a named module
-    1. `moduleName` = `dirname(require statement)`
+    1. `moduleName` = [`dirname`](https://nodejs.org/api/path.html#path_path_dirname_p)`(require path)`
     1. match if `moduleName` is or starts with one of these aliases
 
         | alias                  | directory                  |
@@ -40,11 +40,11 @@ Along with the change came some new semantics around how require statements reso
       1. path + '.jsx'
       1. path + '.less'
       1. path
-      1. path/${basename(path)} + '.js'
-      1. path/${basename(path)} + '.json'
-      1. path/${basename(path)} + '.jsx'
-      1. path/${basename(path)} + '.less'
-      1. path/${basename(path)}
+      1. path/${[basename](https://nodejs.org/api/path.html#path_path_basename_p_ext)(path)} + '.js'
+      1. path/${[basename](https://nodejs.org/api/path.html#path_path_basename_p_ext)(path)} + '.json'
+      1. path/${[basename](https://nodejs.org/api/path.html#path_path_basename_p_ext)(path)} + '.jsx'
+      1. path/${[basename](https://nodejs.org/api/path.html#path_path_basename_p_ext)(path)} + '.less'
+      1. path/${[basename](https://nodejs.org/api/path.html#path_path_basename_p_ext)(path)}
       1. path/index + '.js'
       1. path/index + '.json'
       1. path/index + '.jsx'
