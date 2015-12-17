@@ -31,7 +31,7 @@ Along with the change came some new semantics around how require statements reso
       1. move to the parent directory
       1. start again at *2.iii* until reaching the root directory or a match is found
     1. if a match was found
-      1. replace the `moduleName` prefix from the require statement with the full path of the match and proceed to 3
+      1. replace the `moduleName` prefix from the require statement with the full path of the match and proceed to *3*
 
   1. search for a file
     1. the first of the following paths that resolves to a **file** is our match
