@@ -1,4 +1,4 @@
-`server.basePath` is a setting you can users can set to tell Kibana that it's running "within" a subdirectory of a domain. When this is the case Kibana must include the `server.basePath` in any absolute URL it creates.
+`server.basePath` is a setting you can set to tell Kibana that it's running "within" a subdirectory of a domain. When this is the case Kibana must include the `server.basePath` in any absolute URL it creates.
 
 For example: An organization might have a single domain for "log management", `https://logmgmt.internal.net`, and they want to expose kibana 4 at `https://logmgmt.internal.net/kibana4/`. They would need to set `server.basePath: '/kibana4'`
 
