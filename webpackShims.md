@@ -2,7 +2,7 @@
 
 # hacking module resolution
 
-Webpack follows the same approach that node.js popularized when resolving the location of modules, which is detailed in [Resolving Require Paths](Resolving-Require-Paths). In that article you will see that as webpack moves up from the directory of the file it will look for a named module at `webpackShims/{name}` right before it looks for `node_modules/{name}`. This allows us to override the file an import resolves to by placing strategically named files into the `webpackShims` directory.
+Webpack follows the same approach that node.js popularized when resolving the location of modules, which is detailed in [Resolving Require Paths](Resolving-Require-Paths). In that article you will see that as webpack moves up from the directory of the file it will look for a named module at `webpackShims/{name}` right before it looks for `node_modules/{name}`. This allows us to override the file an import resolves to by placing strategically named files into a `webpackShims` directory.
 
 For instance, if a file contained the import statement `import 'angular'` node.js' conventions suggest that webpack should load the `node_modules/angular` module, but if we create `webpackShims/angular.js` then webpack will instead load that. It then becomes the job of `webpackShims/angular.js` to load the actual angular module, which it could do by importing a more specific path, say `node_modules/angular/angular.js`.
 
