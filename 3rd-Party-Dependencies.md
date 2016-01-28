@@ -5,7 +5,7 @@ Before you can use an external library with Kibana you have to install it. You d
 
 ## npm
 
-With [npm](https://npmjs.org/) available pulling in a library will be very simple, most of the time. Unfortunately the trend of publishing browser libraries to npm is fairly new, and browser-only libraries that may not yet be available.
+With [npm](https://npmjs.org/) available pulling in a library will be very simple, most of the time. Unfortunately the trend of publishing browser libraries to npm is fairly new, and many mature browser-only libraries have not made the jump quite yet.
 
 If you are able to [find the library you want on npm](http://npmsearch.com/) then installing and using it looks like this:
 
