@@ -26,4 +26,4 @@ Since node_modules is ideally managed by npm (and not git) downloading code from
 
 ## excluding code from transpilation
 
-This is a fairly strange use case, but it could be done if necessary. Since `webpackShims` is not designed for application code the entire directory is excluded from babel transpilation. This means that you can include large, complex, build outputs here and bring the optimization process to a halt (just a slow crawl).
+This is a fairly strange use case, but it could be done if necessary. Since `webpackShims` is not designed for application code the entire directory is excluded from babel transpilation. This means that you can include large, complex, build outputs here and prevent the optimization process from grinding to a halt (just a slow crawl).
