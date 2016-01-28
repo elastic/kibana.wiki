@@ -34,7 +34,7 @@ Once you have published the version of the library you want to use, simply insta
 
 ### copy the library to `webpackShims`
 
-If you aren't comfortable publishing a library to npm, or are otherwise prevented from doing so, your other option is to save the library inside a `webpackShims` directory. For more information about `webpackShims` checkout the section below.
+If you aren't comfortable publishing a library to npm, or are otherwise prevented from doing so, your other option is to save the library inside a `webpackShims` directory. For more information checkout the [webpackShims](webpackShims) article.
 
 ```sh
 # in your terminal, cd into your plugin
