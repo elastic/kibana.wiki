@@ -9,7 +9,9 @@ For instance, if a file contained the import statement `import 'angular'` node.j
 This is beneficial for a few reasons:
  1. gives us the ability to import dependencies for a module before it is loaded [[example](https://github.com/elastic/kibana/blob/master/webpackShims/elasticsearch.js#L1)]
  2. allows us to change the export value provided by a module [[example](https://github.com/elastic/kibana/blob/master/webpackShims/angular.js#L3)]
- 3. it allows us to override modules local to where it's used [[example](https://github.com/elastic/sense/tree/master/public/webpackShims/ace)], sense uses a customized version of ace
+ 3. it allows us to override modules local to where it's used [[example](https://github.com/elastic/sense/tree/master/public/webpackShims/ace)]
+  - the version of ace linked to in the example is a customized version used for sense
+  - kibana also uses the ace editor, but because webpackShims follows the node.js' approach both kibana and sense can have different versions at the same time.
  4. it allows automatically including plugins or mixins [[example](https://github.com/elastic/kibana/blob/master/webpackShims/lodash.js)]
 
 # uses
