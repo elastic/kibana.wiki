@@ -52,7 +52,8 @@ Now that you have a plugin defined, adding hacks to it is simple.
       "name": "my_plugin",
       "version": "0.0.1",
       "kibana": {
-        "hack": "hello_world.js" // note that paths are relative to the public directory
+        # note that paths are relative to the public directory
+        "hack": "hello_world.js"
       }
     }
     ```
