@@ -9,3 +9,7 @@
 
 # process
  - [Running a release](Release-Process)
+
+# hacks
+ - [Community Hacks](Community-Hacks)
+ - [Writing Hacks](Writing-Hacks)
