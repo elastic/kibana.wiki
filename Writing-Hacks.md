@@ -1,7 +1,7 @@
-Sledgehammers are base-level UI extension for Kibana. They are included in every application and have access to all services, directives, everything.
+Hacks are base-level UI extension for Kibana. They are included in every application and have access to all services, directives, everything.
 
 ## Create your own
-Sledgehammers are provided to Kibana through plugins, so before you create any hacks you should create a plugin for them to go in.
+Hacks are provided to Kibana through plugins, so before you create any hacks you should create a plugin for them to go in.
 
 ### Start with a plugin
 A plugin has two important parts:
