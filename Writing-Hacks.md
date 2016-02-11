@@ -1,6 +1,3 @@
-# kibana-hacks
-A collection of Kibana hacks written by the community
-
 Sledgehammers are base-level UI extension for Kibana. They are included in every application and have access to all services, directives, everything.
 
 ## Create your own
