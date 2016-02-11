@@ -4,3 +4,6 @@ A collection of Kibana hacks written by the community
 
 # Dev tools
  - [expose_configuration](https://github.com/spalger/kibana-hacks/blob/master/public/expose_configuration.js) — expose the `config` service on the window so you can tweak it from the console
+
+# Collection of Hacks
+ - [SimianHacker's Kibana Hacks](https://github.com/simianhacker/kibana-hacks)
