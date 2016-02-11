@@ -47,12 +47,12 @@ Now that you have a plugin defined, adding hacks to it is simple.
  2. Now tell Kibana that this file is a hack by adding it to your package.json:
 
     `package.json`:
-    ```json
+    ```js
     {
       "name": "my_plugin",
       "version": "0.0.1",
       "kibana": {
-        # note that paths are relative to the public directory
+        // note that paths are relative to the public directory
         "hack": "hello_world.js"
       }
     }
