@@ -8,9 +8,7 @@ A collection of Kibana hacks written by the community
 ### Visualization
  - [metric thresholds](https://github.com/rashidkpc/kibana-hacks/tree/master/metric-thresholds)
 
-### Dev
- - [expose_configuration](https://github.com/spalger/kibana-hacks/blob/master/public/expose_configuration.js) — expose the `config` service on the window so you can tweak it from the console
-
 ### Collections
  - [rashidkpc](https://github.com/rashidkpc/kibana-hacks)
  - [simianhacker](https://github.com/simianhacker/kibana-hacks)
+ - [spalger](https://github.com/spalger/kibana-hacks)
