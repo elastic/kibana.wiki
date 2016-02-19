@@ -7,6 +7,9 @@
  - [using 3rd party deps](3rd-party-dependencies)
  - [webpackShims](webpackShims)
 
+# plugin dev
+ - [resources](Plugin-Resources)
+
 # process
  - [Running a release](Release-Process)
 
