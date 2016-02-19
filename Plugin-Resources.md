@@ -3,3 +3,4 @@ Here are some resources that will be helpful for getting started with plugin dev
  - [contributing.md](https://github.com/elastic/kibana/blob/master/CONTRIBUTING.md)
  - simple boilerplate [[zip](https://github.com/spalger/kibana-plugin-boilerplate/tree/super-simple.zip)] [[repo](https://github.com/spalger/kibana-plugin-boilerplate/tree/super-simple)]
  - plugin generator [npm](https://npmjs.org/generator-kibana-plugin) [repo](https://github.com/elastic/generator-kibana-plugin)
+ - [Plugin options](https://github.com/elastic/kibana/blob/master/src/server/plugins/Plugin.js): what options does the `kibana.Plugin` class accept?
