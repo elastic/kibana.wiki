@@ -1,2 +1,7 @@
 * [Sense](https://www.elastic.co/guide/en/sense/current/introduction.html) - web-based console for interacting with the Elasticsearch REST API
 * [Timelion](https://github.com/elastic/timelion/blob/master/README.md) - time-series data composer for Kibana
+* [Tagcloud](https://github.com/stormpython/tagcloud) - tagcloud visualization
+* [Heatmap](https://github.com/stormpython/heatmap) - heatmap visualization
+* [Radar](https://github.com/sirensolutions/kibi_radar_vis) - radar visualization
+* [Sunburst](https://github.com/JuanCarniglia/kbn_sunburst_vis) - sunburst visualization
+* [Circles](https://github.com/JuanCarniglia/kbn_circles_vis) - circles visualization
