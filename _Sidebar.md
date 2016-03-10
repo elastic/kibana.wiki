@@ -10,6 +10,7 @@
 # plugin dev
  - [resources](Plugin-Resources)
  - [UiExport types](UiExport-Types)
+ - [known plugins](Known-Plugins)
 
 # process
  - [Running a release](Release-Process)
