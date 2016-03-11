@@ -5,6 +5,7 @@
 * [Heatmap](https://github.com/stormpython/heatmap) (stormpython) - heatmap visualization
 * [Radar](https://github.com/sirensolutions/kibi_radar_vis) (SIREN) - radar visualization
 * [Wordcloud](https://github.com/sirensolutions/kibi_wordcloud_vis) (SIREN) - wordcloud visualization
+* [Timeline](https://github.com/sirensolutions/kibi_timeline_vis) (SIREN) - timeline visualization
 * [Sunburst](https://github.com/JuanCarniglia/kbn_sunburst_vis) (JuanCarniglia) - sunburst visualization
 * [Circles](https://github.com/JuanCarniglia/kbn_circles_vis) (JuanCarniglia) - circles visualization
 * [OAuth 2](https://github.com/trevan/oauth2) (trevan) - Add OAuth to Kibana 4
