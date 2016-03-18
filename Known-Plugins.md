@@ -14,7 +14,6 @@ Visualizations
 * [Circles](https://github.com/JuanCarniglia/kbn_circles_vis) (JuanCarniglia) - circles visualization
 
 Other
-* [OAuth 2](https://github.com/trevan/oauth2) (trevan) - adds OAuth to Kibana 4
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
 
 _Note: If you want your plugin to be added to this page, ping us on IRC (#kibana on irc.freenode.net) or file a Github issue in the Kibana repo._
