@@ -4,15 +4,15 @@ Apps
 * [Timelion](https://github.com/elastic/timelion/blob/master/README.md) - time-series data composer for Kibana
 
 Visualizations
-* [Tagcloud](https://github.com/stormpython/tagcloud) (stormpython) - tagcloud visualization
-* [Heatmap](https://github.com/stormpython/heatmap) (stormpython) - heatmap visualization
-* [Vectormap](https://github.com/stormpython/vectormap) (stormpython) - vectorm map visualization
-* [Radar](https://github.com/sirensolutions/kibi_radar_vis) (SIREN) - radar visualization
-* [Wordcloud](https://github.com/sirensolutions/kibi_wordcloud_vis) (SIREN) - wordcloud visualization
-* [Timeline](https://github.com/sirensolutions/kibi_timeline_vis) (SIREN) - timeline visualization
-* [Sunburst](https://github.com/JuanCarniglia/kbn_sunburst_vis) (JuanCarniglia) - sunburst visualization
-* [Circles](https://github.com/JuanCarniglia/kbn_circles_vis) (JuanCarniglia) - circles visualization
-* [Sankey](https://github.com/chenryn/kbn_sankey_vis) (Chenryn) - Sankey visualization
+* [Tagcloud](https://github.com/stormpython/tagcloud) (stormpython)
+* [Heatmap](https://github.com/stormpython/heatmap) (stormpython)
+* [Vectormap](https://github.com/stormpython/vectormap) (stormpython)
+* [Radar](https://github.com/sirensolutions/kibi_radar_vis) (SIREN)
+* [Wordcloud](https://github.com/sirensolutions/kibi_wordcloud_vis) (SIREN)
+* [Timeline](https://github.com/sirensolutions/kibi_timeline_vis) (SIREN)
+* [Sunburst](https://github.com/JuanCarniglia/kbn_sunburst_vis) (JuanCarniglia)
+* [Circles](https://github.com/JuanCarniglia/kbn_circles_vis) (JuanCarniglia)
+* [Sankey](https://github.com/chenryn/kbn_sankey_vis) (Chenryn)
 
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
