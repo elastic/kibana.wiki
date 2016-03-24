@@ -12,6 +12,7 @@ Visualizations
 * [Timeline](https://github.com/sirensolutions/kibi_timeline_vis) (SIREN) - timeline visualization
 * [Sunburst](https://github.com/JuanCarniglia/kbn_sunburst_vis) (JuanCarniglia) - sunburst visualization
 * [Circles](https://github.com/JuanCarniglia/kbn_circles_vis) (JuanCarniglia) - circles visualization
+* [Sankey](https://github.com/chenryn/kbn_sankey_vis) (Chenryn) - Sankey visualization
 
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
