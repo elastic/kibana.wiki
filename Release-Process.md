@@ -71,7 +71,7 @@ When all QA is finished and you're ramping up to do the official release, you'll
    ```
  Do not push this tag until the actual release, otherwise people will start using it and it's always possible that you'll need to push new commits up until the last minute.
 
- 5. Follow the instructions from "creating a build" above
+ 5. Follow the instructions from [Creating a build](https://github.com/elastic/kibana/wiki/Release-Process#creating-a-build) above
 
 # Release day
 
