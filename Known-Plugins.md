@@ -12,6 +12,7 @@ Visualizations
 * [Timeline](https://github.com/sirensolutions/kibi_timeline_vis) (SIREN)
 * [Sunburst](https://github.com/JuanCarniglia/kbn_sunburst_vis) (JuanCarniglia)
 * [Circles](https://github.com/JuanCarniglia/kbn_circles_vis) (JuanCarniglia)
+* [Boxplot](https://github.com/JuanCarniglia/kbn_boxplot_violin_vis) (JuanCarniglia)
 * [Sankey](https://github.com/chenryn/kbn_sankey_vis) (Chenryn)
 
 Other
