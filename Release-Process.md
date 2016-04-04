@@ -31,19 +31,27 @@ You'll create multiple snapshot builds for internal testing and QA. For the fina
    git clean -fdx -e ".aws-config.json" -e "config/kibana.dev.yml"
    ```
 
- 3. Install node modules
+ 3. Check your node version
+
+ It's imperative that you are using the exact same node version that is listed in `.node-version` and `package.json`. Manually double check that:
+
+   ```sh
+   node -v
+   ```
+
+ 4. Install node modules
  
    ```sh
    npm install
    ```
 
- 4. Run the release task
+ 5. Run the release task
    
    ```sh
    node_modules/.bin/grunt release
    ```
 
- 5. Distribute links to the team so they can test
+ 6. Distribute links to the team so they can test
 
 
 # Creating the final release build
