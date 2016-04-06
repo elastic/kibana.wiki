@@ -14,7 +14,8 @@ Visualizations
 * [Circles](https://github.com/JuanCarniglia/kbn_circles_vis) (JuanCarniglia)
 * [Boxplot](https://github.com/JuanCarniglia/kbn_boxplot_violin_vis) (JuanCarniglia)
 * [Sankey](https://github.com/chenryn/kbn_sankey_vis) (Chenryn)
-* [HTML](https://github.com/raystorm-place/kibana-html-plugin)  (Raystorm)
+* [HTML](https://github.com/raystorm-place/kibana-html-plugin) (Raystorm)
+* [Slider](https://github.com/raystorm-place/kibana-slider-plugin) (Raystorm)
 
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
