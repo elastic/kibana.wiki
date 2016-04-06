@@ -13,6 +13,7 @@ Visualizations
 * [Sunburst](https://github.com/JuanCarniglia/kbn_sunburst_vis) (JuanCarniglia)
 * [Circles](https://github.com/JuanCarniglia/kbn_circles_vis) (JuanCarniglia)
 * [Boxplot](https://github.com/JuanCarniglia/kbn_boxplot_violin_vis) (JuanCarniglia)
+* [Picture values](https://github.com/JuanCarniglia/kbn_picture_values_vis) (JuanCarniglia)
 * [Sankey](https://github.com/chenryn/kbn_sankey_vis) (Chenryn)
 * [HTML](https://github.com/raystorm-place/kibana-html-plugin) (Raystorm)
 * [Slider](https://github.com/raystorm-place/kibana-slider-plugin) (Raystorm)
