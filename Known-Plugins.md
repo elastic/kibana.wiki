@@ -17,6 +17,7 @@ Visualizations
 * [Sankey](https://github.com/chenryn/kbn_sankey_vis) (Chenryn)
 * [HTML](https://github.com/raystorm-place/kibana-html-plugin) (Raystorm)
 * [Slider](https://github.com/raystorm-place/kibana-slider-plugin) (Raystorm)
+* [Percent as Image](https://github.com/JuanCarniglia/kbn_percent_nice_vis) (JuanCarniglia)
 
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
