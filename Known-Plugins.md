@@ -4,6 +4,7 @@ Apps
 * [Timelion](https://github.com/elastic/timelion/blob/master/README.md) - time-series data composer for Kibana
 
 Visualizations
+* [Line](https://github.com/sbeyn/kibana-plugin-line-sg) (sbeyn)
 * [Gauge](https://github.com/sbeyn/kibana-plugin-gauge-sg) (sbeyn)
 * [Traffic](https://github.com/sbeyn/kibana-plugin-traffic-sg) (sbeyn)
 * [Tagcloud](https://github.com/stormpython/tagcloud) (stormpython)
