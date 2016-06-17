@@ -6,87 +6,82 @@ Before running the release you need to have credentials for s3 that will allow y
 
 ## Setup credentials
 
- 1. Get the keys from another contributor and place in a `.aws-config.json` file at the root of the kibana repo. Use the following format:
-    
-   ```json
-   {
-     "key": "<access key>",
-     "secret": "<secret>"
-   }
-   ```
+  1. Get the keys from another contributor and place in a `.aws-config.json` file at the root of the kibana repo. Use the following format:
 
- 2. Make a copy of this file outside of the repo, in case it gets deleted (via `git clean` for instance)
+    ```json
+    {
+      "key": "<access key>",
+      "secret": "<secret>"
+    }
+    ```
+
+  2. Make a copy of this file outside of the repo, in case it gets deleted (via `git clean` for instance)
+
+  3. You will need AWS console access for S3 to do the non-staging public release.
 
 
-# Creating a build
+# Create a branch for this version
+
+If there isn't one already, make sure to create a branch on git for this specific version.  The branch name should *exactly* match the version in the [README.md](README.md) and [package.json](package.json).
+
+  ```sh
+  git checkout -b <version>
+  ```
+
+# Create a release candidate
 
 You'll create multiple snapshot builds for internal testing and QA. For the final release, you'll end up repeating these steps in addition to a few others.
 
- 1. Make sure you're on the branch with all of the relevant commits you want to build
- 2. Clean out all changes (including .DS_Stores files and other hidden files)
+  1. Make sure you're on the branch with all of the relevant commits you want to build
 
-   ```sh
-   git clean -fdxn -e ".aws-config.json" -e "config/kibana.dev.yml"
-   ## check files that would be removed
-   git clean -fdx -e ".aws-config.json" -e "config/kibana.dev.yml"
-   ```
+  2. Check your node version
 
- 3. Check your node version
+    It's imperative that you are using the exact same node version that is listed in `.node-version` and `package.json`. Manually double check that:
 
- It's imperative that you are using the exact same node version that is listed in `.node-version` and `package.json`. Manually double check that:
+    ```sh
+    node -v
+    ```
 
-   ```sh
-   node -v
-   ```
+  3. Clean out all changes (including .DS_Stores files and other hidden files)
 
- 4. Install node modules
- 
-   ```sh
-   npm install
-   ```
+    ```sh
+    git clean -fdxn -e ".aws-config.json" -e "config/kibana.dev.yml"
+    ## check files that would be removed
+    git clean -fdx -e ".aws-config.json" -e "config/kibana.dev.yml"
+    ```
 
- 5. Run the release task
-   
-   ```sh
-   node_modules/.bin/grunt release
-   ```
+  4. Install node modules
 
- 6. Distribute links to the team so they can test
+    ```sh
+    npm install
+    ```
 
+  5. Run the release task
 
-# Creating the final release build
+    ```sh
+    npm run release -- --release
+    ```
 
-When all QA is finished and you're ramping up to do the official release, you'll need to create the final build.
+  6. Distribute links to the team so they can test
 
- 1. Make sure you're on the release branch
- 2. Replace all instances of previous version with new version (`4.2.0-snapshot` to `4.2.0` for example)
-   1. package.json
-     - `"version"` field
-   2. README.md
-     - title
-     - snapshot urls
- 3. Commit those changes. If you need to make any last minute changes/commits to this version, make sure this commit is the latest on the branch.
-
-   ```sh
-   git commit -a -m "version <version>"
-   ```
- Do not push this commit until the actual release, otherwise people will start using it and it's always possible that you'll need to push new commits up until the last minute.
-
- 4. Tag that commit. If you need to add last minute changes/commits to this version, make sure to update this tag.
-
-   ```sh
-   git tag "v<version>"
-   ```
- Do not push this tag until the actual release, otherwise people will start using it and it's always possible that you'll need to push new commits up until the last minute.
-
- 5. Follow the instructions from [Creating a build](https://github.com/elastic/kibana/wiki/Release-Process#creating-a-build) above
 
 # Release day
 
- 1. As part of the organized release day activities, you'll need to push the kibana artifacts that you created:
+When you're ready to pull the trigger on the public release, you'll publish the most recent release candidate, which at this point should have no outstanding known issues.
 
-   ```sh
-   git push upstream <branch>
-   git push upstream v<version>
-   ```
- 2. Make sure there is a blog post, the downloads page is updated including links to release notes and this verion's readme, there's a forum post, and there's a tweet.
+1. Create a tag
+
+  Make sure you're on the exact same commit as the release candidate you're about to publish.
+
+  Ideally, all version tags will be GPG signed. https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work
+
+  ```sh
+  git tag -s "v<version>" -m "version <version>"
+  git push upstream v<version>
+  ```
+
+2. Publish the most recent release candidate builds
+
+  For now, this process is manual. Log into AWS console and navigate to the S3 bucket/path of the release candidate that you just tagged. Copy all of the artifacts (.zip, .tar.gz, .rpm, .deb, .sha1.txt) to the public kibana path.
+
+3. Make sure there is a blog post, the downloads page is updated including links to release notes and this verion's readme, there's a forum post, and there's a tweet.
