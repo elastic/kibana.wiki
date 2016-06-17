@@ -1,3 +1,6 @@
+Packs (5.0+)
+* [X-Pack](https://www.elastic.co/downloads/x-pack) - security, monitoring, reporting, alerts, graph
+
 Apps
 * [Sense](https://www.elastic.co/guide/en/sense/current/introduction.html) - web-based console for interacting with the Elasticsearch REST API
 * [Shield](https://www.elastic.co/guide/en/shield/current/kibana.html) - kibana component to the elasticsearch shield plugin, adds security and a login screen
