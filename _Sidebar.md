@@ -6,6 +6,7 @@
  - [autoloading](Autoloading)
  - [using 3rd party deps](3rd-party-dependencies)
  - [webpackShims](webpackShims)
+ - [Jenkins CI](Jenkins-CI)
 
 # plugin dev
  - [resources](Plugin-Resources)
