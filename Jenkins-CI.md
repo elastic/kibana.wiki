@@ -30,4 +30,4 @@ _Can't find the failure in the intern output?_ For Intern based tests, failures 
 
 ## Retry failed PR tests
 
-If your PR was not properly validated, but you are confident that it was because of some strange hiccup in the environment (selenium race condition, git hickup, etc.) then you can try rerunning the tests with the comment "jenkins, test it"
+If your PR was not properly validated, but you are confident that it was because of some strange hiccup in the environment (selenium race condition, git hiccup, etc.) then you can try rerunning the tests with the comment "jenkins, test it".
