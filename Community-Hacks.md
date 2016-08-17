@@ -7,6 +7,7 @@ A collection of Kibana hacks written by the community
 
 ### Visualization
  - [metric thresholds](https://github.com/rashidkpc/kibana-hacks/tree/master/metric-thresholds)
+ - [Various from @JuanCarniglia](https://github.com/JuanCarniglia?tab=repositories)
 
 ### Collections
  - [rashidkpc](https://github.com/rashidkpc/kibana-hacks)
