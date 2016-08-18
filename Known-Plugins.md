@@ -29,5 +29,6 @@ Visualizations
 
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
+* [Time picker as a dashboard panel](https://github.com/nreese/kibana-time-plugin) Widget to view and edit the time range from within dashboards. 
 
 _Note: If you want your plugin to be added to this page, ping us on IRC (#kibana on irc.freenode.net) or file a Github issue in the Kibana repo._
