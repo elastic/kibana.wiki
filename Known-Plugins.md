@@ -29,11 +29,10 @@ Visualizations
 * [Percent as Image](https://github.com/JuanCarniglia/kbn_percent_nice_vis) (JuanCarniglia)
 * [Enhanced Tilemap](https://github.com/nreese/enhanced_tilemap) (nreese)
 * [Network Plugin](https://github.com/dlumbrer/kbn_network) (dlrumbrer)
-* [Logo Hack](https://github.com/elasticfence/kibana-logo-hack) (elasticfence)
-* [Alert App for Elasticsearch](https://github.com/elasticfence/kaae) (elasticfence)
 
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
 * [Time picker as a dashboard panel](https://github.com/nreese/kibana-time-plugin) Widget to view and edit the time range from within dashboards. 
+* [Logo Hack](https://github.com/elasticfence/kibana-logo-hack) (elasticfence)
 
 _Note: If you want your plugin to be added to this page, ping us on IRC (#kibana on irc.freenode.net) or file a Github issue in the Kibana repo._
