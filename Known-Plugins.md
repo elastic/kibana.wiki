@@ -29,6 +29,8 @@ Visualizations
 * [Percent as Image](https://github.com/JuanCarniglia/kbn_percent_nice_vis) (JuanCarniglia)
 * [Enhanced Tilemap](https://github.com/nreese/enhanced_tilemap) (nreese)
 * [Network Plugin](https://github.com/dlumbrer/kbn_network) (dlrumbrer)
+* [Logo Hack](https://github.com/elasticfence/kibana-logo-hack) (elasticfence)
+* [Alert App for Elasticsearch](https://github.com/elasticfence/kaae) (elasticfence)
 
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
