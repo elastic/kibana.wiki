@@ -6,6 +6,7 @@ Apps
 * [Shield](https://www.elastic.co/guide/en/shield/current/kibana.html) - kibana component to the elasticsearch shield plugin, adds security and a login screen
 * [Timelion](https://github.com/elastic/timelion/blob/master/README.md) - time-series data composer for Kibana
 * [LogTrail](https://github.com/sivasamyk/logtrail) - View, analyze, search and tail log events in realtime with a developer/sysadmin friendly interface
+* [Alert App for Elasticsearch](https://github.com/elasticfence/kaae) (elasticfence)
 
 Visualizations
 * [Swimlanes](https://github.com/prelert/kibana-swimlane-vis) (prelert)
