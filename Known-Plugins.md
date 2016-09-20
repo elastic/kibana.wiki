@@ -29,7 +29,7 @@ Visualizations
 * [Slider](https://github.com/raystorm-place/kibana-slider-plugin) (Raystorm)
 * [Percent as Image](https://github.com/JuanCarniglia/kbn_percent_nice_vis) (JuanCarniglia)
 * [Enhanced Tilemap](https://github.com/nreese/enhanced_tilemap) (nreese)
-* [Network Plugin](https://github.com/dlumbrer/kbn_network) (dlrumbrer)
+* [Network Plugin](https://github.com/dlumbrer/kbn_network) (dlumbrer)
 
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
