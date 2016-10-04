@@ -8,6 +8,9 @@ Apps
 * [LogTrail](https://github.com/sivasamyk/logtrail) - View, analyze, search and tail log events in realtime with a developer/sysadmin friendly interface
 * [Alert App for Elasticsearch](https://github.com/elasticfence/kaae) (elasticfence)
 
+Timelion Extensions
+* [mathlion](https://github.com/fermiumlabs/mathlion) - enables equation parsing and advanced math under Timelion
+
 Visualizations
 * [Swimlanes](https://github.com/prelert/kibana-swimlane-vis) (prelert)
 * [Metric colors](https://github.com/Oxalide/kibana_metric_vis_colors) (Oxalide)
@@ -30,9 +33,6 @@ Visualizations
 * [Percent as Image](https://github.com/JuanCarniglia/kbn_percent_nice_vis) (JuanCarniglia)
 * [Enhanced Tilemap](https://github.com/nreese/enhanced_tilemap) (nreese)
 * [Network Plugin](https://github.com/dlumbrer/kbn_network) (dlumbrer)
-
-Timelion Extensions
-* [mathlion](https://github.com/fermiumlabs/mathlion) - enables equation parsing and advanced math under Timelion
 
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
