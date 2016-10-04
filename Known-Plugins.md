@@ -31,6 +31,9 @@ Visualizations
 * [Enhanced Tilemap](https://github.com/nreese/enhanced_tilemap) (nreese)
 * [Network Plugin](https://github.com/dlumbrer/kbn_network) (dlumbrer)
 
+Timelion Extensions
+* [mathlion](https://github.com/fermiumlabs/mathlion) - enables equation parsing and advanced math under Timelion
+
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
 * [Time picker as a dashboard panel](https://github.com/nreese/kibana-time-plugin) Widget to view and edit the time range from within dashboards. 
