@@ -14,7 +14,7 @@
  - [known plugins](Known-Plugins)
 
 # process
- - [Running a release](Release-Process)
+ - [Running a release](4.6.x-Release-Process)
 
 # hacks
  - [Community Hacks](Community-Hacks)
