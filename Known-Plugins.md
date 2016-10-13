@@ -32,6 +32,7 @@ Visualizations
 * [Percent as Image](https://github.com/JuanCarniglia/kbn_percent_nice_vis) (JuanCarniglia)
 * [Enhanced Tilemap](https://github.com/nreese/enhanced_tilemap) (nreese)
 * [Network Plugin](https://github.com/dlumbrer/kbn_network) (dlumbrer)
+* [C3JS Visualizations](https://github.com/mstoyano/kbn_c3js_vis) (mstoyano)
 
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
