@@ -13,7 +13,6 @@ Timelion Extensions
 
 Visualizations
 * [Swimlanes](https://github.com/prelert/kibana-swimlane-vis) (prelert)
-* [Time](https://github.com/nreese/kibana-time-plugin) (nreese)
 * [Metric colors](https://github.com/Oxalide/kibana_metric_vis_colors) (Oxalide)
 * [Line](https://github.com/sbeyn/kibana-plugin-line-sg) (sbeyn)
 * [Gauge](https://github.com/sbeyn/kibana-plugin-gauge-sg) (sbeyn)
