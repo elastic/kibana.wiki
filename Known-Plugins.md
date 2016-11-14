@@ -35,6 +35,7 @@ Visualizations
 * [Network Plugin](https://github.com/dlumbrer/kbn_network) (dlumbrer)
 * [C3JS Visualizations](https://github.com/mstoyano/kbn_c3js_vis) (mstoyano)
 * [Health Metric](https://github.com/clamarque/Kibana_health_metric_vis) (clamarque)
+* [Extended Metric](https://github.com/ommsolutions/kibana_ext_metrics_vis) (ommsolutions)
 
 Other
 * [Kibana iFrame Communicator](https://github.com/bondib/kibana-iframe-communicator-plugin) (bondib) - exposes Kibana internals for communication within an iFrame
