@@ -13,9 +13,6 @@
  - [UiExport types](UiExport-Types)
  - [known plugins](Known-Plugins)
 
-# process
- - [Running a 4.x release](4.6.x-Release-Process)
-
 # hacks
  - [Community Hacks](Community-Hacks)
  - [Writing Hacks](Writing-Hacks)
