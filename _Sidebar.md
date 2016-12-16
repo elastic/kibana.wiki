@@ -10,7 +10,3 @@
  - [resources](Plugin-Resources)
  - [UiExport types](UiExport-Types)
  - [known plugins](Known-Plugins)
-
-# hacks
- - [Community Hacks](Community-Hacks)
- - [Writing Hacks](Writing-Hacks)
