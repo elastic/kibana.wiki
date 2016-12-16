@@ -2,7 +2,6 @@
  - [Dealing with basePath](KibanaDev.dealingWithBasePath)
  - [BasePathProxy](KibanaDev.BasePathProxy)
  - [resolving module paths](Resolving-Require-Paths)
- - [visualization walk-through](https://github.com/spalger/kibana/wiki/vis-walk-through)
  - [autoloading](Autoloading)
  - [using 3rd party deps](3rd-party-dependencies)
  - [webpackShims](webpackShims)
