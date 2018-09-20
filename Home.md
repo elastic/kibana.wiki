@@ -9,3 +9,4 @@
 
 ## Kibana Testing
 - [Functional Testing](https://www.elastic.co/guide/en/kibana/current/development-functional-tests.html)
+- [Guidelines](https://github.com/elastic/kibana/wiki/Kibana-Testing) 
