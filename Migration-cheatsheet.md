@@ -1,0 +1,1 @@
+[See *Migration guide*](https://github.com/elastic/kibana/blob/master/src/core/MIGRATION.md).
